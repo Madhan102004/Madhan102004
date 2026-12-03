@@ -14,10 +14,11 @@
 
 ## 👨‍💻 About Me
 
-Hello! I'm **Madhan R**, a BCA graduate from **Jamal Mohamed College (2022–2025)**.
+Hello! I'm **Madhan R**, a MCA graduate from **Jamal Mohamed College (2025–2027)**.
 
 I'm an aspiring software developer interested in building applications, exploring new technologies, and improving my programming skills.
 
+- 🎓 Master of Computer Applications (MCA).
 - 🎓 Bachelor of Computer Applications (BCA).
 - 💻 Interested in Software Development.
 - 🌐 Exploring Web Development.
